@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Layout Demo</title>
+  <style>
+    header, nav, main, aside, footer {
+      border: 1px solid #ccc;
+      padding: 10px;
+      margin: 5px;
+    }
+    body {
+      display: grid;
+      grid-template-areas:
+        "header header"
+        "nav nav"
+        "main aside"
+        "footer footer";
+      grid-template-columns: 2fr 1fr;
+      grid-gap: 10px;
+    }
+    header { grid-area: header; }
+    nav { grid-area: nav; }
+    main { grid-area: main; }
+    aside { grid-area: aside; }
+    footer { grid-area: footer; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Website Header</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>Main Content Area</h2>
+    <p>This is where your primary content goes.</p>
+  </main>
+
+  <aside>
+    <h2>Sidebar</h2>
+    <p>Additional links or ads can go here.</p>
+  </aside>
+
+  <footer>
+    <p>&copy; 2026 My Website</p>
+  </footer>
+</body>
+</html>
+ 
